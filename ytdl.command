@@ -169,9 +169,9 @@ download() {  # $1 = link, $2 = mp3 | wav | mp4
 choose_and_download() {  # $1 = link
   local url="$1" c
   printf '\n%sWhat do you want?%s\n' "$BOLD" "$RST"
-  echo "  1) MP3   audio (music, podcasts)"
-  echo "  2) WAV   audio, full quality (bigger files)"
-  echo "  3) MP4   video"
+  echo "  1) MP3"
+  echo "  2) WAV"
+  echo "  3) MP4"
   while :; do
     read -r -p "Type 1, 2 or 3 and press Return (just Return = cancel): " c || return
     c=$(clean "$c")

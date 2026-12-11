@@ -30,9 +30,9 @@ YT Downloader opens by itself and gets added to your **Dock**. You can close the
 
    | Type | You get |
    |:---:|---|
-   | **1** | **MP3**: audio, for music and podcasts |
-   | **2** | **WAV**: audio at full quality (bigger files) |
-   | **3** | **MP4**: video |
+   | **1** | MP3 |
+   | **2** | WAV |
+   | **3** | MP4 |
 
 4. Your file is saved in **Downloads › YT Downloader**.
 5. Paste another link to keep going.
